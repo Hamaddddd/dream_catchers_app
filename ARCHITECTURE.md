@@ -1,4 +1,5 @@
 # Dream Catchers — Architecture & Module Flow
+# Hamad Ahmed — Flutter Developer
 
 This document explains how the app is organized, how data flows between modules, and which files to read first when exploring the codebase.
 
